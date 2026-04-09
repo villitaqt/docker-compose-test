@@ -1,0 +1,17 @@
+{
+  "user": {
+    "height_cm": 175,
+    "weight_kg": 70,
+    "rank": "Madera"
+  },
+  "workout_today": {
+    "date": "2026-04-08",
+    "exercise": "Curl de Biceps",
+    "sets": [
+      { "id": 1, "reps": 12, "completed": false },
+      { "id": 2, "reps": 12, "completed": false },
+      { "id": 3, "reps": 12, "completed": false },
+      { "id": 4, "reps": 12, "completed": false }
+    ]
+  }
+}

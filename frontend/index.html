@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Ranks MVP</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="glass-panel">
+            <div class="header-content">
+                <h1>Fitness Arena</h1>
+                <div class="user-badge">
+                    <span class="rank-icon">🏆</span>
+                    <span id="user-rank" class="rank-text">Cargando...</span>
+                </div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-label">Tu IMC (BMI)</span>
+                    <span id="user-bmi" class="stat-value">--</span>
+                </div>
+                <div class="stat-box highlight">
+                    <span class="stat-label">Peso Ideal (Curl)</span>
+                    <span id="recommended-weight" class="stat-value">-- kg</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <section class="workout-section">
+                <div class="section-header">
+                    <h2>Misión de Hoy</h2>
+                    <span id="workout-date" class="date-badge">--</span>
+                </div>
+                
+                <div class="workout-card glass-panel">
+                    <h3 id="exercise-name">Curl de Biceps</h3>
+                    <p class="workout-desc">Completa todas las series para ascender de Rango.</p>
+                    
+                    <div id="sets-container" class="sets-list">
+                        <!-- Generado dinámicamente -->
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- Toast Notification -->
+        <div id="toast" class="toast hidden">
+            <span id="toast-msg">Mensaje</span>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

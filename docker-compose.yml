@@ -1,0 +1,14 @@
+services:
+  # El "Cerebro"
+  api-backend:
+    build: ./backend # Docker busca el Dockerfile dentro de la carpeta /backend
+    ports:
+      - "8080:3000" #Tu PC (8080) -> Contenedor (3000)
+
+  # La "Cara" (Frontend)
+  app-frontend:
+    build: ./frontend # Docker busca el Dockerfile dentro de la carpeta /frontend
+    ports:
+      - "4000:80" # Expone el puerto 80 del contenedor al 80 de tu PC
+    depends_on:
+      - api-backend # Espera a que el backend esté listo antes de arrancar
